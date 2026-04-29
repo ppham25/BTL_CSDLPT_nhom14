@@ -1,6 +1,8 @@
 # Demo CSDL phân tán - Hệ thống đăng ký học phần nhiều cơ sở
 
-## 1. Công nghệ
+B23DCCN666 _ Phạm Thị Thu Phương
+B23DCCN932 _ Lương Duy Vinh
+B23DCCN \_ Vũ Quốc Hiếu
 
 - MySQL
 - Python
@@ -8,7 +10,7 @@
 - pandas
 - mysql-connector-python
 
-## 2. Cấu trúc
+## Cấu trúc
 
 ```text
 sql/
@@ -21,7 +23,7 @@ app.py
 requirements.txt
 ```
 
-## 3. Cách chạy
+## Cách chạy
 
 ### Bước 1: Tạo database và dữ liệu mẫu
 
@@ -45,8 +47,6 @@ streamlit run app.py
 3. Truy vấn phân tán
 4. Kiểm thử lớp đầy, đăng ký trùng, đồng thời
 5. Nhật ký thao tác
-
-## 4. Khi thầy hỏi sâu
 
 - 5 truy vấn phân tán: mở `sql/02_distributed_queries.sql`
 - Transaction/khóa đồng thời: mở `sql/03_concurrency_demo.sql`
